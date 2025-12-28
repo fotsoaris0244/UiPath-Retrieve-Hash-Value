@@ -1,4 +1,4 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="Main" this:Main.in_HashMethod="sha-1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" this:Main.in_HashMethod="sha-1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <x:Members>
     <x:Property Name="in_InputString" Type="InArgument(x:String)" />
     <x:Property Name="in_HashMethod" Type="InArgument(x:String)" />
@@ -125,31 +125,34 @@
       <AssemblyReference>System.Data.SqlClient</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="876.0000000000001,1288.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="876.0000000000001,1580.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="Retrieve Hash Code" sap:VirtualizedContainerService.HintSize="483.2,1265.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="Retrieve Hash Code" sap:VirtualizedContainerService.HintSize="534.4,1557.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge SHA1 online" sap:VirtualizedContainerService.HintSize="449.6,1182.4" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="01d379fb-d861-4641-a7ba-b17c5ed556bd" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge SHA1 online" sap:VirtualizedContainerService.HintSize="500.8,1474.4" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="01d379fb-d861-4641-a7ba-b17c5ed556bd" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,942.4" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="467.2,1234.4" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="x:String" Name="HashMethod" />
+              </Sequence.Variables>
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT textToHashId'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382.4,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="01d379fb-d861-4641-a7ba-b17c5ed556bd" Text="[in_InputString]" Version="V4">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT textToHashId'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="433.6,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="01d379fb-d861-4641-a7ba-b17c5ed556bd" Text="[in_InputString]" Version="V4">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable BrowserURL="sha1-online.com" CVScreenId="a437c32d-3cf0-4649-ac57-bde28984c272" ContentHash="9TfI8-b-DEmTX_3rW06Kyw" CvElementArea="723, 576, 415, 29" CvType="InputBox" DesignTimeRectangle="723, 578, 415, 27" DesignTimeScaleFactor="1.25" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='textToHashId' tag='INPUT' type='text' class='' aaname='' /&gt;" Guid="68448ee4-75b1-422a-bc66-459ada891c2b" InformativeScreenshot="2aed2c999fafd82f53cfbe490887a015.png" Reference="KMpjlTDlqk-eCzDEA9dl8g/XjBcBNhe1UC7mcwq0BtxCw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 online' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
                     <uix:TargetAnchorable.Anchors>
@@ -170,7 +173,7 @@
                   </uix:VerifyExecutionTypeIntoOptions>
                 </uix:NTypeInto.VerifyOptions>
               </uix:NTypeInto>
-              <uix:NSelectItem DisplayName="Select Item 'tiger128,4'" sap:VirtualizedContainerService.HintSize="382.4,189.6" sap2010:WorkflowViewState.IdRef="NSelectItem_1" Item="[in_HashMethod]" ScopeIdentifier="01d379fb-d861-4641-a7ba-b17c5ed556bd" Version="V4">
+              <uix:NSelectItem DisplayName="Select Item 'tiger128,4'" sap:VirtualizedContainerService.HintSize="433.6,189.6" sap2010:WorkflowViewState.IdRef="NSelectItem_1" Item="[in_HashMethod]" ScopeIdentifier="01d379fb-d861-4641-a7ba-b17c5ed556bd" Version="V4">
                 <uix:NSelectItem.Items>
                   <scg:List x:TypeArguments="x:String" Capacity="38">
                     <x:String>sha-1</x:String>
@@ -217,7 +220,7 @@
                   <uix:TargetAnchorable BrowserURL="sha1-online.com" CVScreenId="1963c2fe-dd2e-43c8-8965-4fe60d81b767" ContentHash="U75ZdmtfqkaE-6t3foWNZA" CvElementArea="903, 437, 113, 27" CvType="InputBox" DesignTimeRectangle="905, 439, 109, 23" DesignTimeScaleFactor="1.25" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl tag='SELECT' type='' class='' aaname='' /&gt;" Guid="482463e4-7a8c-4893-84ce-02f9718c6d31" InformativeScreenshot="32c026410dded1fca977060996b47087.png" Reference="KMpjlTDlqk-eCzDEA9dl8g/36wta9QTn0Cwv5yJ66daqg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 online' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" />
                 </uix:NSelectItem.Target>
               </uix:NSelectItem>
-              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'hash'" sap:VirtualizedContainerService.HintSize="382.4,225.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="01d379fb-d861-4641-a7ba-b17c5ed556bd" Version="V4">
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'hash'" sap:VirtualizedContainerService.HintSize="433.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="01d379fb-d861-4641-a7ba-b17c5ed556bd" Version="V4">
                 <uix:NClick.Target>
                   <uix:TargetAnchorable BrowserURL="sha1-online.com" CVScreenId="a437c32d-3cf0-4649-ac57-bde28984c272" ContentHash="GbjUvT7yQU-9BYy1kLbILQ" CvElementArea="1135, 576, 61, 29" CvTextArea="1146, 582, 40, 15" CvTextArgument="hash" CvType="Button" DesignTimeRectangle="1138, 578, 58, 27" DesignTimeScaleFactor="1.25" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='submit' class='' aaname='hash' check:text='hash' /&gt;" Guid="dbfb2109-9f0c-4bc9-9245-a95409f3bb97" InformativeScreenshot="47eee896e999ee273fdedf7ed7d22623.png" Reference="KMpjlTDlqk-eCzDEA9dl8g/fhLk_tbiC0K1ntcxyO8ePg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 online' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
                     <uix:TargetAnchorable.Anchors>
@@ -238,17 +241,26 @@
                   </uix:VerifyExecutionOptions>
                 </uix:NClick.VerifyOptions>
               </uix:NClick>
-              <uix:NGetText DisplayName="Get Text 'deba2a9950e71675d84b6e1…'" sap:VirtualizedContainerService.HintSize="382.4,180.8" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="01d379fb-d861-4641-a7ba-b17c5ed556bd" TextString="[out_HashValue]" Version="V4">
+              <Assign sap:VirtualizedContainerService.HintSize="433.6,114.4" sap2010:WorkflowViewState.IdRef="Assign_2">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[HashMethod]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">[in_HashMethod]</InArgument>
+                </Assign.Value>
+              </Assign>
+              <uix:NGetText DisplayName="Get Hash Value" sap:VirtualizedContainerService.HintSize="433.6,189.6" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="01d379fb-d861-4641-a7ba-b17c5ed556bd" TextString="[out_HashValue]" Version="V4">
                 <uix:NGetText.Target>
-                  <uix:TargetAnchorable BrowserURL="sha1-online.com" CVScreenId="77a648f6-9cd5-46b7-9740-df93c1678bb0" ContentHash="fyboP5e9jkqIjS6CGxSiOA" CvTextArea="759, 857, 615, 22" CvType="AnyWordGroup" DesignTimeRectangle="757, 856, 617, 27" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='result-sha1' tag='SPAN' type='' class='' /&gt;" Guid="d0aa5200-28f2-49f1-b1f0-3e17ce199f36" InformativeScreenshot="04bc04e26a5c1d451261ddd6cd2e1d17.png" Reference="KMpjlTDlqk-eCzDEA9dl8g/mSzkSFpHuEOa0BP9yCo7bw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 online' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable BrowserURL="sha1-online.com" CVScreenId="77a648f6-9cd5-46b7-9740-df93c1678bb0" ContentHash="7BcCHVNC50OGzNgAxHF9dw" CvTextArea="759, 857, 615, 22" CvType="AnyWordGroup" DesignTimeRectangle="565, 672, 947, 23" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='result-sha1' tag='SPAN' type='' class='' /&gt;" Guid="d0aa5200-28f2-49f1-b1f0-3e17ce199f36" InformativeScreenshot="a6dcccdbdc91bffb6415d9c6773a5145.png" Reference="KMpjlTDlqk-eCzDEA9dl8g/mSzkSFpHuEOa0BP9yCo7bw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 online' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
                     <uix:TargetAnchorable.Anchors>
-                      <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
-                        <uix:Target CVScreenId="77a648f6-9cd5-46b7-9740-df93c1678bb0" CvTextArea="759, 857, 615, 22" CvTextArgument="deba2a9950e71675d84b6e163984e562b7a930d8" CvType="Text" DesignTimeRectangle="759, 857, 611, 23" ElementType="Text" Guid="9894fea3-b6d6-4a4f-b4e3-e538870d7b2c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="aa8a5f5b-c3d8-4ba4-8e58-3795c6ca24f0" CvTextArea="490, 675, 63, 22" CvTextArgument="[string.Format(&quot;{0}:&quot;, HashMethod)]" CvType="Text" DesignTimeRectangle="490, 675, 63, 23" ElementType="Text" Guid="36d5299b-e4bc-43fb-9ea8-3a00b070ccbc" ImageBase64="" SearchSteps="CV" TargetType="ComputerVisionBased" />
                       </scg:List>
                     </uix:TargetAnchorable.Anchors>
                   </uix:TargetAnchorable>
                 </uix:NGetText.Target>
               </uix:NGetText>
+              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,168.8" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[in_InputString + &quot; hashed by &quot; + in_HashMethod + &quot; is &quot; + out_HashValue]" />
             </Sequence>
           </ActivityAction>
         </uix:NApplicationCard.Body>

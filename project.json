@@ -2,7 +2,7 @@
   "name": "Retrieve Hash Code",
   "projectId": "68ab0a31-9de2-415b-be40-e691d8a38630",
   "description": "Blank Process",
-  "main": "Main.xaml",
+  "main": "RetrieveHashValue.xaml",
   "dependencies": {
     "UiPath.Excel.Activities": "[2.24.4]",
     "UiPath.Mail.Activities": "[1.24.2]",
@@ -43,14 +43,23 @@
     "processOptions": {
       "ignoredFiles": []
     },
-    "fileInfoCollection": [],
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "cbfb68b3-226b-4007-9aea-ff16f22c0b3c",
+        "dataVariationFilePath": ".variations\\Results_Sheet1.json",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TC_HashValue.xaml"
+      }
+    ],
     "saveToCloud": false
   },
   "expressionLanguage": "VisualBasic",
   "entryPoints": [
     {
-      "filePath": "Main.xaml",
-      "uniqueId": "7be02cdf-9eb9-4956-aea7-6533bcfe7b8b",
+      "filePath": "RetrieveHashValue.xaml",
+      "uniqueId": "86fc1499-c8eb-4414-937f-ca9ca0dfdef9",
       "input": [],
       "output": []
     }
