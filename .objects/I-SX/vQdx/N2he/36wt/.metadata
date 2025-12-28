@@ -1,0 +1,14 @@
+﻿{
+  "Name": "tiger128,4",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "36wta9QTn0Cwv5yJ66daqg",
+  "Reference": "KMpjlTDlqk-eCzDEA9dl8g/36wta9QTn0Cwv5yJ66daqg",
+  "ParentRef": "KMpjlTDlqk-eCzDEA9dl8g/N2heUMsidU-K9hR95c3YQA",
+  "Created": "2025-12-28T17:10:55.0440042Z",
+  "Updated": "2025-12-28T17:10:55.0440042Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

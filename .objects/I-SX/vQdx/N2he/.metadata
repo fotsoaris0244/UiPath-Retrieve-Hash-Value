@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge SHA1 online",
+  "Type": "Screen",
+  "Id": "N2heUMsidU-K9hR95c3YQA",
+  "Reference": "KMpjlTDlqk-eCzDEA9dl8g/N2heUMsidU-K9hR95c3YQA",
+  "ParentRef": "KMpjlTDlqk-eCzDEA9dl8g/vQdxKkepzkOcfyul0ViPPA",
+  "Created": "2025-12-28T16:50:39.7930931Z",
+  "Updated": "2025-12-28T16:50:39.7930931Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge SHA1 online",
+  "Type": "App",
+  "Id": "I-SXTVVZw06g0-_viGvBvg",
+  "Reference": "KMpjlTDlqk-eCzDEA9dl8g/I-SXTVVZw06g0-_viGvBvg",
+  "Created": "2025-12-28T16:50:39.4763656Z",
+  "Updated": "2025-12-28T16:50:39.4763656Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
